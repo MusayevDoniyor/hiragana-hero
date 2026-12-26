@@ -56,18 +56,18 @@ const App: React.FC = () => {
   }));
 
   return (
-    <div className="min-h-screen bg-slate-50 text-slate-900 flex flex-col font-sans">
+    <div className="min-h-screen bg-[#faf7f0] text-slate-900 flex flex-col font-sans">
       {/* Header */}
-      <header className="bg-white border-b border-slate-200 sticky top-0 z-20 shadow-sm">
+      <header className="bg-[#faf7f0]/95 backdrop-blur border-b border-stone-200 sticky top-0 z-20">
         <div className="max-w-7xl mx-auto px-4 py-3">
           {/* Top Row: Logo & Settings */}
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-4">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-3">
             <div className="flex items-center gap-3">
-               <div className="w-10 h-10 bg-red-500 rounded-xl flex items-center justify-center text-white font-bold text-xl jp-font shadow-lg shadow-red-200 rotate-3">
+               <div className="w-10 h-10 bg-[#b92d1c] rounded-md flex items-center justify-center text-white text-2xl jp-serif -rotate-3">
                 あ
               </div>
               <h1 className="font-bold text-2xl tracking-tight text-slate-800">
-                Hiragana<span className="text-red-500">Hero</span>
+                Hiragana<span className="text-[#b92d1c]">Hero</span>
               </h1>
             </div>
             
@@ -82,14 +82,14 @@ const App: React.FC = () => {
                 value={language} 
                 options={langOptions} 
                 onChange={(v) => setLanguage(v as AppLanguage)} 
-                className="z-30 mr-8"
+                className="z-30"
                 align="right"
               />
             </div>
           </div>
 
           {/* Bottom Row: Navigation Tabs */}
-          <nav className="flex gap-2 overflow-x-auto pb-1 no-scrollbar">
+          <nav className="grid grid-cols-4 gap-1 sm:flex sm:gap-2">
              <NavButton active={mode === AppMode.LEARN} onClick={() => handleNavClick(AppMode.LEARN)} label={t.study} icon={<BookOpen size={18} />} />
              <NavButton active={mode === AppMode.MEMORIZE} onClick={() => handleNavClick(AppMode.MEMORIZE)} label={t.memorize} icon={<Brain size={18} />} />
              <NavButton active={mode === AppMode.QUIZ} onClick={() => handleNavClick(AppMode.QUIZ)} label={t.quiz} icon={<Gamepad2 size={18} />} />
@@ -137,10 +137,10 @@ const NavButton: React.FC<{ active: boolean; onClick: () => void; label: string;
   <button
     onClick={onClick}
     className={`
-      px-4 py-2 rounded-xl font-bold transition-all flex items-center gap-2 whitespace-nowrap text-sm border
+      px-1 sm:px-4 py-2 rounded-xl font-bold transition-all flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 text-center text-xs sm:text-sm leading-tight border
       ${active 
-        ? 'bg-slate-800 text-white border-slate-800 shadow-lg shadow-slate-200' 
-        : 'bg-white text-slate-500 border-transparent hover:bg-slate-100 hover:text-slate-700'}
+        ? 'bg-slate-900 text-white border-slate-900' 
+        : 'text-slate-600 border-transparent hover:bg-stone-200/60 hover:text-slate-900'}
     `}
   >
     {icon}

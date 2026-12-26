@@ -177,6 +177,8 @@ export const VOCAB_TOPICS: VocabTopic[] = [
 export const TRANSLATIONS = {
   [AppLanguage.ENG]: {
     study: "Study",
+    intro: "Learn hiragana one character at a time",
+    introText: "Tap a character to hear it and get a memory trick. Your progress stays in this browser.",
     quiz: "Quiz",
     build: "Word Builder",
     memorize: "Memorize",
@@ -202,6 +204,8 @@ export const TRANSLATIONS = {
   },
   [AppLanguage.UZB]: {
     study: "O'rganish",
+    intro: "Hiraganani bitta-bitta belgidan o'rganing",
+    introText: "Belgini bosing: talaffuzini eshitasiz va eslab qolish usulini olasiz. Natijangiz shu brauzerda saqlanadi.",
     quiz: "Test",
     build: "So'z Yasash",
     memorize: "Yodlash",
@@ -227,6 +231,8 @@ export const TRANSLATIONS = {
   },
   [AppLanguage.RUS]: {
     study: "Учить",
+    intro: "Учите хирагану знак за знаком",
+    introText: "Нажмите на знак, чтобы услышать его и получить подсказку для запоминания. Прогресс хранится в этом браузере.",
     quiz: "Тест",
     build: "Конструктор",
     memorize: "Запомнить",
@@ -252,6 +258,8 @@ export const TRANSLATIONS = {
   },
   [AppLanguage.DEU]: {
     study: "Lernen",
+    intro: "Hiragana lernen, Zeichen für Zeichen",
+    introText: "Tippe auf ein Zeichen, um es zu hören und eine Merkhilfe zu bekommen. Dein Fortschritt bleibt in diesem Browser.",
     quiz: "Quiz",
     build: "Wortbau",
     memorize: "Merken",
@@ -277,6 +285,8 @@ export const TRANSLATIONS = {
   },
   [AppLanguage.JPN]: {
     study: "勉強",
+    intro: "ひらがなを一文字ずつ覚えよう",
+    introText: "文字を押すと発音が聞けて、覚え方のヒントが出ます。進み具合はこのブラウザに保存されます。",
     quiz: "クイズ",
     build: "言葉作り",
     memorize: "暗記",

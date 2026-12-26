@@ -51,18 +51,24 @@ const HiraganaChart: React.FC<HiraganaChartProps> = ({ language, fontStyle, lear
 
   return (
     <div className="p-4 pb-24 max-w-5xl mx-auto">
-      <div className="mb-8 text-center bg-white p-6 rounded-2xl border border-slate-100 shadow-sm">
-        <h2 className="text-3xl font-bold text-slate-800 mb-2">{t.study}</h2>
-        <div className="flex justify-center items-center gap-2">
-           <div className="h-2 w-48 bg-slate-100 rounded-full overflow-hidden">
-              <div 
-                className="h-full bg-green-500 transition-all duration-500" 
+      <div className="relative mb-8 overflow-hidden rounded-3xl bg-[#b92d1c] p-6 sm:p-10 text-white">
+        <span className="absolute -right-4 -bottom-10 text-[11rem] sm:text-[15rem] leading-none text-white/15 jp-serif select-none" aria-hidden="true">
+          あ
+        </span>
+        <div className="relative max-w-xl">
+          <h2 className="text-3xl sm:text-4xl font-bold leading-tight text-balance">{t.intro}</h2>
+          <p className="mt-3 text-white/90 font-semibold">{t.introText}</p>
+          <div className="mt-6 flex items-center gap-3">
+            <div className="h-2.5 w-full max-w-xs bg-white/25 rounded-full overflow-hidden">
+              <div
+                className="h-full bg-white transition-all duration-500"
                 style={{ width: `${(learnedChars.length / HIRAGANA_DATA.length) * 100}%` }}
               ></div>
-           </div>
-           <span className="text-xs font-bold text-slate-500">
-             {Math.round((learnedChars.length / HIRAGANA_DATA.length) * 100)}%
-           </span>
+            </div>
+            <span className="text-sm font-bold tabular-nums whitespace-nowrap">
+              {learnedChars.length} / {HIRAGANA_DATA.length}
+            </span>
+          </div>
         </div>
       </div>
 
